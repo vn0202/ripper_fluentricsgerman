@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact us - Fluentrics German Language Institute</title>
+    <meta name="description" content="Get in touch with Fluentrics German Language Institute in Pune. Address, phone, email, and a contact form for A1–B2 German courses." />
+    <!-- Tailwind Play CDN (generates CSS at runtime). For a zero-JS build, I can compile Tailwind and swap this for a static CSS file. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root { --brand:#F77C25; --brand-dark:#ee2d26; --ink:#1c1c1c; }
+        .container { max-width: 1200px; }
+    </style>
+    <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
+</head>
+<body class="text-slate-800 antialiased">
+<!-- Top bar -->
+<div class="bg-slate-100 text-sm">
+    <div class="container mx-auto flex flex-wrap items-center justify-between gap-4 px-4 py-2">
+        <p>Call Us Today! <a class="font-medium text-slate-900 hover:underline" href="tel:+917666761960">+91-7666 761 960</a> | <a class="font-medium text-slate-900 hover:underline" href="mailto:fluentrics6818@gmail.com">fluentrics6818@gmail.com</a></p>
+        <div class="hidden md:flex items-center gap-4">
+            <a class="hover:text-blue-600" href="https://www.facebook.com/fluentrics/" target="_blank" rel="noopener">Facebook</a>
+            <a class="hover:text-red-600" href="#" target="_blank" rel="noopener">YouTube</a>
+            <a class="hover:text-pink-600" href="#" target="_blank" rel="noopener">Instagram</a>
+            <a class="hover:text-blue-700" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+    </div>
+</div>
+
+<!-- Header / Nav -->
+<header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-30">
+    <div class="container mx-auto flex items-center justify-between px-4 py-3">
+        <a href="/" class="flex items-center gap-3">
+            <img src="/images/logo.avif" alt="Fluentrics German Language Institute" class="w-28" />
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 uppercase text-sm">
+            <a class="hover:text-amber-600" href="/">Home</a>
+            <a class="hover:text-amber-600" href="/about-us.html">About Us</a>
+            <div class="relative group">
+                <a class="hover:text-amber-600" href="/our-courses.html">Our Courses</a>
+            </div>
+            <a class="hover:text-amber-600" href="/contact.html">Contact Us</a>
+
+        </nav>
+    </div>
+</header>
+
+<!-- Page Title / Breadcrumb -->
+<section class="bg-gradient-to-br from-amber-50 to-orange-50 border-b border-slate-200">
+    <div class="container mx-auto px-4 py-10">
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900">Contact us</h1>
+        <nav class="mt-2 text-sm text-slate-600">
+            <a class="hover:underline" href="/">Home</a>
+            <span class="mx-1">»</span>
+            <span class="text-slate-800">Contact us</span>
+        </nav>
+    </div>
+</section>
+
+<!-- Contact content -->
+<main class="py-14">
+    <div class="container mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-8">
+            <!-- Form card -->
+            <div class="rounded-2xl border bg-white p-6">
+                <h2 class="text-2xl font-bold text-amber-600">Let’s Keep In Touch</h2>
+                <form action="#" method="post" class="mt-6 space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700">Name</label>
+                        <input type="text" name="your-name" required placeholder="Name"
+                               class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-amber-500" />
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700">Email</label>
+                            <input type="email" name="your-email" required placeholder="Email"
+                                   class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-amber-500" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700">Contact Number</label>
+                            <input type="tel" name="phonenumber" required placeholder="Contact Number"
+                                   class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-amber-500" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700">Course</label>
+                        <select name="courses" required
+                                class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-amber-500">
+                            <option value="" selected>Select Course</option>
+                            <option value="A1 Beginner Level">A1 Beginner Level</option>
+                            <option value="A2 Elementary Level">A2 Elementary Level</option>
+                            <option value="B1 Intermediate Level">B1 Intermediate Level</option>
+                            <option value="B2 Upper-Intermediate Level">B2 Upper-Intermediate Level</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-700">Message</label>
+                        <textarea name="your-message" rows="4" placeholder="Message"
+                                  class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit"
+                                class="inline-flex items-center rounded-xl bg-amber-600 px-5 py-3 text-white font-semibold hover:bg-amber-700">
+                            Submit
+                        </button>
+                    </div>
+                    <!-- Note: original site uses Contact Form 7 & phone country plugins. Here it's plain HTML with required fields. -->
+                </form>
+            </div>
+
+            <!-- Info card -->
+            <div class="rounded-2xl border bg-white p-6 space-y-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-amber-600">Find Us</h2>
+                    <div class="mt-4 space-y-4 text-slate-700">
+                        <div class="flex gap-3">
+                            <span class="mt-1">📍</span>
+                            <div>
+                                <div class="font-medium">Fluentrics German Language Institute</div>
+                                <p>Sinhgad Rd. Above Somnath Dugdhalaya,<br>
+                                    Near Shetkari Hotel, Anand Nagar,<br>
+                                    Sinhgad Road, Pune, Maharashtra 411051</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <span class="mt-1">📞</span>
+                            <a class="hover:underline" href="tel:+917666761960">+91-7666 761 960</a>
+                        </div>
+                        <div class="flex gap-3">
+                            <span class="mt-1">✉️</span>
+                            <a class="hover:underline" href="mailto:fluentrics6818@gmail.com">fluentrics6818@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-semibold">Follow us @</h3>
+                    <div class="mt-3 flex flex-wrap gap-3">
+                        <a href="#" class="inline-flex items-center rounded-md px-3 py-2 text-white bg-[#3b5998]">Facebook</a>
+                        <a href="#" class="inline-flex items-center rounded-md px-3 py-2 text-white bg-[#cd201f]">YouTube</a>
+                        <a href="#" class="inline-flex items-center rounded-md px-3 py-2 text-white bg-[#3f729b]">Instagram</a>
+                        <a href="#" class="inline-flex items-center rounded-md px-3 py-2 text-white bg-[#0077b5]">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Map -->
+<section class="pb-16">
+    <div class="container mx-auto px-4">
+        <div class="rounded-2xl overflow-hidden shadow">
+            <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30272.752806483913!2d73.78779291083983!3d18.479396300000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc295c78c60f019%3A0xe1d891b8b3c6285c!2sFluentrics%20german%20Language%20Institute!5e0!3m2!1sen!2sus!4v1690210094566!5m2!1sen!2sus"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+<footer class="bg-slate-900 text-slate-300">
+    <div class="container mx-auto px-4 py-10 grid sm:grid-cols-2 gap-8">
+        <div>
+            <img src="/images/logo.avif" alt="Fluentrics logo" class="h-10 w-auto mb-4" />
+            <p>Fluentrics German Language Institute — Pune</p>
+            <p class="mt-2">Phone: <a class="hover:underline" href="tel:+917666761960">+91-7666 761 960</a></p>
+            <p>Email: <a class="hover:underline" href="mailto:fluentrics6818@gmail.com">fluentrics6818@gmail.com</a></p>
+        </div>
+        <div>
+            <h3 class="font-semibold text-white">Quick Links</h3>
+            <ul class="mt-3 space-y-2">
+                <li><a class="hover:underline" href="/about-us.html">About Us</a></li>
+                <li><a class="hover:underline" href="/our-courses.html">Our Courses</a></li>
+                <li><a class="hover:underline" href="/contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="border-t border-slate-700 py-4 text-center text-sm">
+        © Fluentrics German Language Institute
+    </div>
+</footer>
+</body>
+</html>
